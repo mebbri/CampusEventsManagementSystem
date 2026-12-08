@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Premium Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="23dp"
+            android:background="@drawable/bg_login_button"
+            android:elevation="5dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CAMPUS EVENTS"
+                android:textColor="#A9D9FF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/event_registration"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="13dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Complete your details to secure your place."
+                android:textColor="#D7E8FF"
+                android:textSize="13sp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Selected Event Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR SELECTED EVENT"
+            android:textColor="#173B70"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.10"
+            android:layout_marginTop="27dp"
+            android:layout_marginBottom="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_login_card"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/selected_event"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#718096"/>
+
+            <TextView
+                android:id="@+id/tvSelectedEvent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/technology_workshop"
+                android:textSize="19sp"
+                android:textColor="#173B70"
+                android:textStyle="bold"
+                android:paddingTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Participant Details Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PARTICIPANT DETAILS"
+            android:textColor="#173B70"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.10"
+            android:layout_marginTop="27dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Participant Name -->
+        <EditText
+            android:id="@+id/etParticipantName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/full_name"
+            android:autofillHints="personName"
+            android:inputType="textPersonName"
+            android:singleLine="true"
+            android:padding="15dp"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/bg_input_field"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Student ID -->
+        <EditText
+            android:id="@+id/etParticipantId"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/student_id"
+            android:autofillHints="username"
+            android:inputType="text"
+            android:singleLine="true"
+            android:padding="15dp"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/bg_input_field"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Email Address -->
+        <EditText
+            android:id="@+id/etParticipantEmail"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/email_address"
+            android:autofillHints="emailAddress"
+            android:inputType="textEmailAddress"
+            android:singleLine="true"
+            android:padding="15dp"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/bg_input_field"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Confirm Registration -->
+        <Button
+            android:id="@+id/btnConfirmRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="@string/confirm_registration"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_login_button"
+            android:backgroundTint="@null"
+            android:elevation="4dp"/>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR CAMPUS. YOUR OPPORTUNITY."
+            android:textColor="#718096"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.08"
+            android:padding="22dp"/>
+
+    </LinearLayout>
+</ScrollView>

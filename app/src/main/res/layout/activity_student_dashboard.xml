@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Premium Welcome Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/bg_login_button"
+            android:elevation="5dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CAMPUS EVENTS"
+                android:textColor="#A9D9FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="STUDENT DASHBOARD"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Student!"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Discover. Connect. Participate."
+                android:textColor="#D7E8FF"
+                android:textSize="13sp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Section Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR CAMPUS EXPERIENCE"
+            android:textColor="#173B70"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.10"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Browse Events -->
+        <Button
+            android:id="@+id/btnBrowseEvents"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:text="BROWSE CAMPUS EVENTS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_login_button"
+            android:backgroundTint="@null"
+            android:elevation="4dp"/>
+
+        <!-- My Registrations -->
+        <Button
+            android:id="@+id/btnMyRegistrations"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="MY REGISTRATIONS"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:backgroundTint="#FFFFFF"
+            android:elevation="3dp"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Notifications -->
+        <Button
+            android:id="@+id/btnNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="NOTIFICATIONS"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:backgroundTint="#FFFFFF"
+            android:elevation="3dp"
+            android:layout_marginTop="13dp"/>
+
+        <!-- Give Feedback -->
+        <Button
+            android:id="@+id/btnGiveFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="GIVE FEEDBACK"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2866C5"
+            android:elevation="3dp"
+            android:layout_marginTop="13dp"/>
+
+        <!-- My Profile -->
+        <Button
+            android:id="@+id/btnMyProfile"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="MY PROFILE"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#173B70"
+            android:backgroundTint="#FFFFFF"
+            android:elevation="3dp"
+            android:layout_marginTop="13dp"/>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MAKE EVERY CAMPUS MOMENT COUNT"
+            android:textColor="#718096"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.08"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="LOG OUT"
+            android:textColor="#A13D35"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FCEEEE"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

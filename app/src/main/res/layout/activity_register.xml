@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JOIN CAMPUS EVENTS"
+            android:textColor="#173B70"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create your account and become part of your campus community."
+            android:textColor="#718096"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Registration Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="@drawable/bg_login_card"
+            android:elevation="5dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create Account"
+                android:textColor="#172B4D"
+                android:textSize="23sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fill in your details below."
+                android:textColor="#7A8799"
+                android:textSize="13sp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Full Name -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="FULL NAME"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="7dp"/>
+
+            <EditText
+                android:id="@+id/etFullName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter your full name"
+                android:inputType="textPersonName"
+                android:singleLine="true"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#666666"
+                android:background="@drawable/bg_input_field"/>
+
+            <!-- Email -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EMAIL ADDRESS"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="17dp"
+                android:layout_marginBottom="7dp"/>
+
+            <EditText
+                android:id="@+id/etRegEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter your email"
+                android:inputType="textEmailAddress"
+                android:singleLine="true"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#666666"
+                android:background="@drawable/bg_input_field"/>
+
+            <!-- Student ID -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="STUDENT ID"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="17dp"
+                android:layout_marginBottom="7dp"/>
+
+            <EditText
+                android:id="@+id/etStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter your student ID"
+                android:inputType="text"
+                android:singleLine="true"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#666666"
+                android:background="@drawable/bg_input_field"/>
+
+            <!-- Role -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ACCOUNT ROLE"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="17dp"
+                android:layout_marginBottom="7dp"/>
+
+            <Spinner
+                android:id="@+id/spRole"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_input_field"
+                android:padding="8dp"
+                android:popupBackground="#FFFFFF"/>
+
+            <!-- Authorization Code -->
+            <EditText
+                android:id="@+id/etOrganizerCode"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Authorization Code"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#666666"
+                android:background="@drawable/bg_input_field"
+                android:layout_marginTop="15dp"
+                android:visibility="gone"/>
+
+            <!-- Password Label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PASSWORD"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="17dp"
+                android:layout_marginBottom="7dp"/>
+
+            <!-- Password with Eye -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input_field">
+
+                <EditText
+                    android:id="@+id/etRegPassword"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Create a password"
+                    android:inputType="textPassword"
+                    android:singleLine="true"
+                    android:padding="14dp"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:background="@android:color/transparent"/>
+
+                <ImageButton
+                    android:id="@+id/btnTogglePassword"
+                    android:layout_width="52dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_eye"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Show password"
+                    android:scaleType="center"
+                    android:padding="14dp"/>
+
+            </LinearLayout>
+
+            <!-- Confirm Password Label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CONFIRM PASSWORD"
+                android:textColor="#344563"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="17dp"
+                android:layout_marginBottom="7dp"/>
+
+            <!-- Confirm Password with Eye -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input_field">
+
+                <EditText
+                    android:id="@+id/etConfirmPassword"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Confirm your password"
+                    android:inputType="textPassword"
+                    android:singleLine="true"
+                    android:padding="14dp"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:background="@android:color/transparent"/>
+
+                <ImageButton
+                    android:id="@+id/btnToggleConfirmPassword"
+                    android:layout_width="52dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_eye"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Show confirmation password"
+                    android:scaleType="center"
+                    android:padding="14dp"/>
+
+            </LinearLayout>
+
+            <!-- Create Account -->
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="CREATE ACCOUNT"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_login_button"
+                android:backgroundTint="@null"
+                android:elevation="3dp"
+                android:layout_marginTop="27dp"/>
+
+            <!-- Login -->
+            <TextView
+                android:id="@+id/tvLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Already have an account? Login"
+                android:textColor="#2456A6"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="16dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR CAMPUS. YOUR COMMUNITY."
+            android:textColor="#8996A8"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:padding="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

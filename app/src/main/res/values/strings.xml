@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Campus Events</string>
+    <string name="selected_event_value">Event: %1$s</string>
+
+    <!-- Event Registration -->
+    <string name="event_registration">EVENT REGISTRATION</string>
+    <string name="selected_event">Selected Event</string>
+    <string name="technology_workshop">Technology Workshop</string>
+    <string name="full_name">Full Name</string>
+    <string name="student_id">Student ID</string>
+    <string name="email_address">Email Address</string>
+    <string name="confirm_registration">Confirm Registration</string>
+
+    <!-- Navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Default Fragment Text -->
+    <string name="lorem_ipsum">Welcome to Campus Events Management System.</string>
+
+    <!-- Menu -->
+    <string name="action_settings">Settings</string>
+
+    <string name="my_profile">MY PROFILE</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="profile_full_name">Full Name</string>
+    <string name="profile_email_address">Email Address</string>
+    <string name="profile_student_id">Student ID</string>
+    <string name="save_profile">Save Profile</string>
+
+</resources>
